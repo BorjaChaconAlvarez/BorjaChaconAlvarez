@@ -23,7 +23,7 @@
 | Project | What it is | |
 |:--|:--|:--|
 | **Kura** | My web app to track manga, anime and video games. Installable PWA with Docker and PostgreSQL. | Private |
-| **Ohara** | My second brain, shared with my AI assistant. Named after the island of scholars in One Piece. | Private |
+| **Ohara** | My second brain, shared with my AI assistant. | Private |
 | [**CowMap**](https://github.com/BorjaChaconAlvarez/CowMap) | Android app in Java with maps and Firebase. | Public |
 | [**ZonaFit**](https://github.com/BorjaChaconAlvarez/ZonaFit) | Java console app to manage gym members, with JDBC and MySQL. | Public |
 
