@@ -10,7 +10,7 @@
 
 ## <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="40" alt=""> About me
 
-- :technologist: I am a `FullStack Developer` at [Econocom](https://www.econocom.es/).
+- :technologist: I am a `FullStack Developer` at `Experience`, working for Telefónica.
 - :student: I am currently studying `Computer Engineering` at the UOC.
 - :iphone: I am getting deeper into `Android` with Kotlin and Jetpack Compose.
 - :seedling: I am currently learning `hexagonal architecture`, `DDD` and `TDD`.
